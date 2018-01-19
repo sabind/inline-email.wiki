@@ -1,6 +1,6 @@
 1. How The Tool Came to Be
 
-1. Building Templates and Block
+1. Building Templates and Blocks
 
     1. Generating a Parent Template
 
