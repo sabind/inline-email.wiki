@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. How The Tool Came to Be
+1. [How The Tool Came to Be](1.-How-The-Tool-Came-to-Be)
 
 1. [Building Templates and Blocks](2.-Building-Templates-and-Blocks)
 
