@@ -1,11 +1,19 @@
-## Table of Contents
+# Inline Email Wiki
 
-1. [How The Tool Came to Be](1.-How-The-Tool-Came-to-Be)
+Inline Email is a small email rendering toolkit for compiling responsive, email-safe HTML and rendering dynamic message data at send time.
 
-1. [Building Templates and Blocks](2.-Building-Templates-and-Blocks)
+Use this wiki for upgrade notes, recommended workflows, and public package maintenance.
 
-    1. [Generating a Parent Template](2.-Building-Templates-and-Blocks#i-generating-a-parent-template)
+## Pages
 
-    1. [Generating Embeddable Blocks](2.-Building-Templates-and-Blocks#ii-generating-embeddable-blocks)
+1. [Getting Started](Getting-Started)
+2. [Responsive Email Blocks](Responsive-Email-Blocks)
+3. [Migrating to v3](Migrating-to-v3)
+4. [Release and Publishing](Release-and-Publishing)
 
-    1. [Tying it all Together](2.-Building-Templates-and-Blocks#iii-tying-it-all-together)
+## Project Links
+
+- [Repository](https://github.com/freethinkingit/inline-email)
+- [npm package](https://www.npmjs.com/package/inline-email)
+- [CI workflow](https://github.com/freethinkingit/inline-email/actions/workflows/ci.yml)
+- [Release workflow](https://github.com/freethinkingit/inline-email/actions/workflows/release.yml)

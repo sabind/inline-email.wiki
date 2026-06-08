@@ -1,1 +1,1 @@
-Made with ❤️ in Playa Vista, CA.
+Inline Email is maintained by Freethinking IT.
